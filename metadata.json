@@ -1,0 +1,7 @@
+{
+  "name": "Data Structure Based Voting System Showcase",
+  "description": "A comprehensive web application demonstrating an Online Voting System built with fundamental data structures like Linked Lists, Hash Tables, and Queues. Includes an interactive simulator and formal academic documentation.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
